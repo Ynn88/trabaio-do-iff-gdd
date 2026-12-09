@@ -128,7 +128,7 @@ if (session_status() === PHP_SESSION_ACTIVE) {
     }
 }
 
-$titulo      = $titulo ?? "Uruguailator";
+$titulo      = $titulo ?? "Arena das Lendas — RPG de Turnos";
 $msg_turno   = $msg_turno ?? "Comece a batalha! Escolha uma ação:";
 $heroi_pct   = ($heroi_hp_max > 0) ? max(0, min(100, round(($heroi_hp / $heroi_hp_max) * 100))) : 0;
 $inimigo_pct = ($inimigo_hp_max > 0) ? max(0, min(100, round(($inimigo_hp / $inimigo_hp_max) * 100))) : 0;

@@ -1,227 +1,290 @@
+
 /* =========================================================================
-   TRABALHO DE CSS — ESTILIZAÇÃO ENXUTA DO RPG DE TURNOS
-   Preencha as cores no :root e os valores em branco (: ;) nas classes abaixo!
+   URUGUAI SIMULATOR — CSS COMPLETO
+   Fonte: Death Note
    ========================================================================= */
 
-/* 1. Paleta de cores principal do seu jogo (já aplicada nos elementos abaixo!) */
+/* FONTE PERSONALIZADA */
+@font-face {
+    font-family: 'Death Note';
+    src: url('assets/fonts/DEATHNOTEFont.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* 1. PALETA DE CORES */
 :root {
-    --cor-fundo:#000000 ;
-    --cor-painel:#301934 ;
-    --cor-borda:#7F00FF ;
-    --cor-destaque:#191970 ;
-    --cor-heroi:#005A87 ;
-    --cor-inimigo:#5C1010 ;
-    --cor-texto:#696969 ;
+    --cor-fundo: #000000;
+    --cor-painel: #301934;
+    --cor-borda: #7F00FF;
+    --cor-destaque: #B69CFF;
+    --cor-heroi: #005A87;
+    --cor-inimigo: #5C1010;
+    --cor-texto: #F2EAF7;
 }
 
-/* 2. Reset geral de margens e espaçamentos de todos os elementos */
+/* 2. RESET GERAL */
 * {
-    box-sizing: ;
-    margin: ;
-    padding: ;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Death Note', sans-serif;
 }
 
-/* 3. Estilo geral do corpo da página (<body>) */
+/* 3. CORPO DA PÁGINA */
 body {
     background-color: var(--cor-fundo);
     color: var(--cor-texto);
-    font-family: ;
-    padding: ;
+    font-size: 17px;
+    padding: 20px;
 }
 
-/* 4. Caixa central (.container) e Cabeçalho do jogo (.topo) */
+/* 4. CONTAINER E CABEÇALHO */
 .container {
-    max-width: ;
-    margin: ;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
 .topo {
-    text-align: ;
-    margin-bottom: ;
+    text-align: center;
+    margin-bottom: 30px;
 }
 
 .topo h1 {
     color: var(--cor-destaque);
-    font-size: ;
-    margin-bottom: ;
+    font-size: 42px;
+    margin-bottom: 15px;
 }
 
-/* 5. Caixa genérica (.painel) usada na Lore, Avisos de Turno, Ações e Histórico */
+.topo p {
+    color: var(--cor-texto);
+    font-size: 18px;
+}
+
+/* 5. PAINÉIS */
 .painel {
     background-color: var(--cor-painel);
-    border: ;
+    border: 2px solid var(--cor-borda);
     border-color: var(--cor-borda);
-    border-left-width: ;
+    border-left-width: 5px;
     border-left-color: var(--cor-destaque);
-    border-radius: ;
-    padding: ;
-    margin-bottom: ;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    color: var(--cor-texto);
 }
 
-/* 6. Grades de organização: Galeria/Estatísticas (3 colunas) e Botões (2 colunas) */
+/* 6. GRADES */
 .grid-3 {
-    display: ;
-    grid-template-columns: ;
-    gap: ;
-    margin-bottom: ;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
 }
 
 .grid-2 {
-    display: ;
-    grid-template-columns: ;
-    gap: ;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
 }
 
-/* 7. Arena de Batalha (.arena): posiciona Herói e Oponente lado a lado */
+/* 7. ARENA DE BATALHA */
 .arena {
-    display: ;
-    justify-content: ;
-    align-items: ;
-    gap: ;
-    margin-bottom: ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
 }
 
 .versus {
-    font-size: ;
-    font-weight: ;
+    font-size: 36px;
+    font-weight: bold;
     color: var(--cor-destaque);
 }
 
-/* 8. Cartão base (.card) usado nos Campeões da Galeria e nos Lutadores da Arena */
+/* 8. CARTÕES DOS PERSONAGENS */
 .card {
-    flex: ;
+    flex: 1;
     background-color: var(--cor-painel);
-    border: ;
+    border: 2px solid var(--cor-borda);
     border-color: var(--cor-borda);
-    border-radius: ;
-    padding: ;
-    text-align: ;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    color: var(--cor-texto);
 }
 
-/* Cor da borda exclusiva do card do seu Herói */
+.card h2 {
+    color: var(--cor-texto);
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+/* BORDA DO HERÓI */
 .card.heroi {
     border-color: var(--cor-heroi);
 }
 
-/* Cor da borda exclusiva do card do Oponente */
+/* BORDA DO INIMIGO */
 .card.inimigo {
     border-color: var(--cor-inimigo);
 }
 
-/* 9. Etiqueta de Classe/Elemento (.tag) e Faixa de Atributos HP/ATK/DEF (.atributos) */
+/* 9. ETIQUETAS E ATRIBUTOS */
 .tag {
-    display: ;
+    display: inline-block;
     background-color: var(--cor-borda);
-    color: var(--cor-texto);
-    padding: ;
-    border-radius: ;
-    font-size: ;
-    font-weight: ;
-    margin-bottom: ;
+    color: #FFFFFF;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 10px;
 }
 
 .atributos {
-    display: ;
-    justify-content: ;
-    flex-wrap: ;
-    gap: ;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 10px;
     background-color: var(--cor-fundo);
-    padding: ;
-    border-radius: ;
-    margin: ;
+    color: #FFFFFF;
+    padding: 12px;
+    border-radius: 5px;
+    margin: 10px 0;
+    font-size: 16px;
 }
 
-/* 10. Imagem do Sprite do Personagem (.sprite) e espelhamento do Oponente (.espelhar) */
+/* 10. IMAGENS DOS PERSONAGENS */
 .sprite {
-    width: ;
-    height: ;
-    object-fit: ;
-    border-radius: ;
-    border: ;
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 10px;
+    border: 2px solid var(--cor-borda);
     border-color: var(--cor-borda);
-    margin: ;
+    margin: 10px;
 }
 
+/* ESPELHAR IMAGEM DO OPONENTE */
 .espelhar {
-    transform: ;
+    transform: scaleX(-1);
 }
 
-/* 11. Barra de Pontos de Vida (.barra-fundo e .barra-hp) */
+/* 11. BARRA DE VIDA */
 .barra-fundo {
-    width: ;
-    height: ;
+    width: 100%;
+    height: 18px;
     background-color: var(--cor-fundo);
-    border-radius: ;
-    overflow: ;
-    margin: ;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 10px 0;
 }
 
 .barra-hp {
-    height: ;
-    background-color: ;
-    transition: ;
+    height: 100%;
+    background-color: #00FF00;
+    transition: width 0.3s ease;
 }
 
 .barra-hp.inimigo-bar {
-    background-color: ;
+    background-color: #FF0000;
 }
 
-/* 12. Estilo geral dos Botões (.btn) e cores individuais dos 4 ataques */
+/* 12. BOTÕES */
 .btn {
-    display: ;
-    width: ;
-    padding: ;
-    border: ;
-    border-radius: ;
+    display: block;
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
     background-color: var(--cor-heroi);
-    color: var(--cor-texto);
-    font-weight: ;
-    text-align: ;
-    text-decoration: ;
-    cursor: ;
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
 }
 
 .btn:hover {
-    filter: ;
+    filter: brightness(1.2);
 }
 
+/* ATAQUE BÁSICO */
 .btn-basico {
-    background-color: ;
+    background-color: #005A87;
 }
 
+/* ATAQUE CARREGADO */
 .btn-carregado {
-    background-color: ;
+    background-color: #7F00FF;
 }
 
+/* HABILIDADE */
 .btn-habilidade {
-    background-color: ;
+    background-color: #B8860B;
 }
 
+/* ITEM */
 .btn-item {
-    background-color: ;
+    background-color: #228B22;
 }
 
-/* 13. Campos de formulário (input/select/textarea) e Tabela de Histórico (.tabela) */
+/* 13. FORMULÁRIOS E TABELA */
 input, select, textarea {
-    width: ;
-    padding: ;
+    width: 100%;
+    padding: 10px;
     background-color: var(--cor-fundo);
-    color: var(--cor-texto);
-    border: ;
+    color: #FFFFFF;
+    border: 1px solid var(--cor-borda);
     border-color: var(--cor-borda);
-    border-radius: ;
-    margin-bottom: ;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-size: 16px;
 }
 
 .tabela {
-    width: ;
-    border-collapse: ;
-    margin-top: ;
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
 }
 
 .tabela th, .tabela td {
-    padding: ;
-    border-bottom: ;
+    padding: 12px;
+    border-bottom: 1px solid var(--cor-borda);
     border-bottom-color: var(--cor-borda);
-    text-align: ;
+    text-align: left;
+    color: var(--cor-texto);
+    font-size: 16px;
+}
+
+/* MELHOR VISIBILIDADE DOS TEXTOS PEQUENOS */
+.card p,
+.card small {
+    color: #E8DFF0;
+    font-size: 16px;
+}
+
+/* ADAPTAÇÃO PARA TELAS MENORES */
+@media (max-width: 800px) {
+    .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .grid-3,
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .arena {
+        flex-direction: column;
+    }
+
+    .topo h1 {
+        font-size: 30px;
+    }
 }
