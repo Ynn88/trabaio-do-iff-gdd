@@ -119,7 +119,7 @@ $personagens = [
         "nome_habilidade"       => "Show do Sofrimento",
         "nome_item"             => "Guitarra do Samuelo",
         "passiva"               => "Instinto de Sobrevivência",
-        "sprite"                => "assets/sprites/p8.svg"
+        "sprite"                => "assets/sprites/samuelo.png"
     ],
 
 
