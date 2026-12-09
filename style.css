@@ -4,7 +4,7 @@
    Fonte: Death Note
    ========================================================================= */
 
-/* FONTE PERSONALIZADA */
+
 @font-face {
     font-family: 'Death Note';
     src: url('assets/fonts/DEATHNOTEFont.ttf') format('truetype');
@@ -12,7 +12,6 @@
     font-style: normal;
 }
 
-/* 1. PALETA DE CORES */
 :root {
     --cor-fundo: #000000;
     --cor-painel: #301934;
@@ -23,7 +22,6 @@
     --cor-texto: #F2EAF7;
 }
 
-/* 2. RESET GERAL */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -31,7 +29,6 @@
     font-family: 'Death Note', sans-serif;
 }
 
-/* 3. CORPO DA PÁGINA */
 body {
     background-color: var(--cor-fundo);
     color: var(--cor-texto);
@@ -39,7 +36,6 @@ body {
     padding: 20px;
 }
 
-/* 4. CONTAINER E CABEÇALHO */
 .container {
     max-width: 1200px;
     margin: 0 auto;
@@ -61,7 +57,6 @@ body {
     font-size: 18px;
 }
 
-/* 5. PAINÉIS */
 .painel {
     background-color: var(--cor-painel);
     border: 2px solid var(--cor-borda);
@@ -74,7 +69,6 @@ body {
     color: var(--cor-texto);
 }
 
-/* 6. GRADES */
 .grid-3 {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -88,7 +82,6 @@ body {
     gap: 15px;
 }
 
-/* 7. ARENA DE BATALHA */
 .arena {
     display: flex;
     justify-content: space-between;
@@ -103,7 +96,6 @@ body {
     color: var(--cor-destaque);
 }
 
-/* 8. CARTÕES DOS PERSONAGENS */
 .card {
     flex: 1;
     background-color: var(--cor-painel);
@@ -121,17 +113,17 @@ body {
     margin-bottom: 10px;
 }
 
-/* BORDA DO HERÓI */
+
 .card.heroi {
     border-color: var(--cor-heroi);
 }
 
-/* BORDA DO INIMIGO */
+
 .card.inimigo {
     border-color: var(--cor-inimigo);
 }
 
-/* 9. ETIQUETAS E ATRIBUTOS */
+
 .tag {
     display: inline-block;
     background-color: var(--cor-borda);
@@ -156,7 +148,7 @@ body {
     font-size: 16px;
 }
 
-/* 10. IMAGENS DOS PERSONAGENS */
+
 .sprite {
     width: 150px;
     height: 150px;
@@ -167,12 +159,12 @@ body {
     margin: 10px;
 }
 
-/* ESPELHAR IMAGEM DO OPONENTE */
+
 .espelhar {
     transform: scaleX(-1);
 }
 
-/* 11. BARRA DE VIDA */
+
 .barra-fundo {
     width: 100%;
     height: 18px;
@@ -192,7 +184,7 @@ body {
     background-color: #FF0000;
 }
 
-/* 12. BOTÕES */
+
 .btn {
     display: block;
     width: 100%;
@@ -212,27 +204,25 @@ body {
     filter: brightness(1.2);
 }
 
-/* ATAQUE BÁSICO */
 .btn-basico {
     background-color: #005A87;
 }
 
-/* ATAQUE CARREGADO */
+
 .btn-carregado {
     background-color: #7F00FF;
 }
 
-/* HABILIDADE */
 .btn-habilidade {
     background-color: #B8860B;
 }
 
-/* ITEM */
+
 .btn-item {
     background-color: #228B22;
 }
 
-/* 13. FORMULÁRIOS E TABELA */
+
 input, select, textarea {
     width: 100%;
     padding: 10px;
@@ -260,14 +250,13 @@ input, select, textarea {
     font-size: 16px;
 }
 
-/* MELHOR VISIBILIDADE DOS TEXTOS PEQUENOS */
+
 .card p,
 .card small {
     color: #E8DFF0;
     font-size: 16px;
 }
 
-/* ADAPTAÇÃO PARA TELAS MENORES */
 @media (max-width: 800px) {
     .grid-3 {
         grid-template-columns: repeat(2, 1fr);
